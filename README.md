@@ -1,6 +1,6 @@
 # Skin Lesion Classification (HAM10000) — Xception (Transfer Learning)
 
-This is a **ready-to-run** reference implementation of your research pipeline:
+This is a **ready-to-run** reference implementation of my research pipeline:
 - Preprocess HAM10000 (resize to 128×128, normalize 0–1, encode labels)
 - Stratified split (train/val/test = 81/9/10)
 - Data augmentation (on-the-fly)
@@ -46,7 +46,3 @@ python -m src.evaluate
 - Optimizer: **Adam(lr=1e-4)**
 - Batch size: **32**, Epochs: **100** (with EarlyStopping)
 - Metrics include **precision, recall, macro & weighted F1** to highlight class imbalance effects.
-
----
-
-If you need me to tailor this to **TFRecords** or a **tf.data** pipeline end-to-end, I can provide that too.
